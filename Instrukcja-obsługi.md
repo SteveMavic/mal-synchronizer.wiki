@@ -26,8 +26,8 @@ Jeżeli nie znaleziono anime o takiej nazwie zalecam usunąć znaki specjalne t.
 ## Skróty klawiszowe Twoim sprzymierzeńcem 
 Gdy klikniesz przycisk `Add` przy anime, które chcesz dodać, pojawią Ci się opcje, które należy uzupełnić 
 
-![uzupełnianie opcji](https://i.imgur.com/UWlWJGg.png) 
+![uzupełnianie opcji](https://i.imgur.com/DdpowtD.png)
 
 Może to być dość mozolna praca, dlatego po kliknięciu skrótu klawiszowego <kbd>Ctrl</kbd>+<kbd>Space</kbd> - status, ocena i liczba obejrzanych odcinków uzupełni się sama (bazując na tym jaki status, ocena i liczba obejrzanych odcinków była ustawiona na Shinden.pl)
 
-![automatycznie uzupełnienie opcji](https://i.imgur.com/LzRdWPV.png)
+![automatycznie uzupełnienie opcji](https://i.imgur.com/S6eUq4J.png)
