@@ -9,9 +9,9 @@
 
 
 ## Menu `Actions`
-`Change names` - zmienia/ustawia nazwy kont, z których pobierane będę listy anime
+`Change names` - zmienia/ustawia nazwy kont, z których pobierane będę listy anime ([zobacz również - Pierwsze uruchomienie, ustawianie nazw kont](https://github.com/SteveMavic/mal-synchronizer/wiki/Pierwsze-uruchomienie,-ustawianie-nazw-kont))
 
-`Change browser path` - zmienia/ustawia lokalizację przeglądarki Firefox
+`Change browser path` - zmienia/ustawia lokalizację przeglądarki Firefox ([zobacz również - Pierwsze uruchomienie, ustawianie ścieżki przeglądarki Firefox](https://github.com/SteveMavic/mal-synchronizer/wiki/Pierwsze-uruchomienie,-ustawianie-%C5%9Bcie%C5%BCki-przegl%C4%85darki-Firefox))
 
 `Exit` - wyłącza program
 
