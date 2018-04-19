@@ -1,4 +1,3 @@
-# Pierwsze uruchomienie
 Przy pierwszym uruchomieniu programu zostaniesz poproszony o wprowadzenie nazw swoich kont ze stron myanimelist.net jak i shinden.pl (tu dodatkowo należy podać ID konta)
 
 
