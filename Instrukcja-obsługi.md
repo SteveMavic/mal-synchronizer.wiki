@@ -7,6 +7,14 @@
 
 `Show anime to add` - wyświetla listę anime do dodania na MyAnimeList
 
+
+## Menu `Actions`
+`Change names` - zmienia/ustawia nazwy kont, z których pobierane będę listy anime
+
+`Change browser path` - zmienia/ustawia lokalizację przeglądarki Firefox
+
+`Exit` - wyłącza program
+
 ## Listy anime
 Obecnie wyróżnia się 2 typy list
 1. Pierwszy typ - widoczny w głównym oknie programu - po kliknięciu na nazwę anime z listy, przeglądarka przenosi na stronę z informacjami o anime w zależności od tego, z jakiej strony informacje o nim zostały pobrane
@@ -20,6 +28,6 @@ Gdy klikniesz przycisk `Add` przy anime, które chcesz dodać, pojawią Ci się 
 
 ![uzupełnianie opcji](https://i.imgur.com/UWlWJGg.png) 
 
-Może to być dość mozolna praca, dlatego po kliknięciu skrótu klawiszowego <kbd>Ctrl</kbd>+<kbd>Space</kbd> - status, ocena i liczba obejrzanych odcinków uzupełni się sama
+Może to być dość mozolna praca, dlatego po kliknięciu skrótu klawiszowego <kbd>Ctrl</kbd>+<kbd>Space</kbd> - status, ocena i liczba obejrzanych odcinków uzupełni się sama (bazując na tym jaki status, ocena i liczba obejrzanych odcinków była ustawiona na Shinden.pl)
 
 ![automatycznie uzupełnienie opcji](https://i.imgur.com/LzRdWPV.png)
